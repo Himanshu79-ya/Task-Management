@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --color-background: #EEF0F2;
+    --color-surface: #FFFFFF;
+    --color-primary: #A2999E;
+    --color-secondary: #C6C7C4;
+    --color-muted: #846A6A;
+    --color-foreground: #353B3C;
+
+    --font-sans: "Geist Variable",sans-serif;
+}
+
+
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    }
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #EEF0F2;
+    color: #353B3C;
+    font-family: "Geist Variable", sans-serif;
+    }
+  button {
+    cursor: pointer;
+    }
+}
